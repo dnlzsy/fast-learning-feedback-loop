@@ -20,13 +20,9 @@ It helps learners move from “I understand the explanation” to “I can do it
 
 ## Install
 
-Copy `SKILL.md` into your agent's skills directory as a folder named `fast-learning-feedback-loop`:
+Ask your AI agent to install this Skill directly from the GitHub repository:
 
-```text
-<skills-directory>/fast-learning-feedback-loop/SKILL.md
-```
-
-For agents that support repository-based skills, you can also clone this repository and register its root as a skill source.
+[https://github.com/dnlzsy/fast-learning-feedback-loop.git](https://github.com/dnlzsy/fast-learning-feedback-loop.git)
 
 ## When to use
 
