@@ -20,13 +20,9 @@
 
 ## 安装
 
-将 `SKILL.md` 放入你的 Agent Skills 目录，并置于名为 `fast-learning-feedback-loop` 的文件夹中：
+让你的 AI 代理直接从 GitHub 仓库安装此 Skill：
 
-```text
-<skills-directory>/fast-learning-feedback-loop/SKILL.md
-```
-
-支持从 Git 仓库加载 Skill 的 Agent，也可以克隆本仓库，并将仓库根目录注册为 Skill 来源。
+[https://github.com/dnlzsy/fast-learning-feedback-loop.git](https://github.com/dnlzsy/fast-learning-feedback-loop.git)
 
 ## 适用场景
 
